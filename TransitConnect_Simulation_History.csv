@@ -1,0 +1,3 @@
+"ID","Date & Time","First Bus","Connecting Bus","Delay","Buffer","Available","Remaining","Risk","Recommendation"
+"2","2026-11-15 07:55:53","BUS102","BUS103","10","10","55","35","Low","Low Risk: Sufficient time is available to catch the connecting bus."
+"1","2026-11-14 16:25:27","BUS102","BUS103","10","5","55","40","Low","Low Risk: Sufficient time is available to catch the connecting bus."

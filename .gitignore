@@ -1,0 +1,12 @@
+build/
+build-wsl/
+TransitConnect_autogen/
+*.o
+*.obj
+*.exe
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.idea/
+.vscode/
