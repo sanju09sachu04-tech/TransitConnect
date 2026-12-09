@@ -340,7 +340,8 @@ void AnalyticsPage::loadAnalytics()
     barSeries->attachAxis(axisX);
 
     QValueAxis *axisY = new QValueAxis();
-    axisY->setRange(0, maxBarValue + 1);
+    axisY->setRange(0, qMax(1, maxBarValue));
+    axisY->setTickCount(qMin(qMax(2, maxBarValue + 1), 7));
     axisY->setLabelFormat("%d");
     barChart->addAxis(axisY, Qt::AlignLeft);
     barSeries->attachAxis(axisY);
@@ -348,6 +349,7 @@ void AnalyticsPage::loadAnalytics()
     QChartView *routeBarView = findChild<QChartView *>("routeBarChartView");
     if (routeBarView) {
         routeBarView->setChart(barChart);
+    
     }
 
     // 3. Populate Transfer Stop Risk Table

@@ -4,9 +4,7 @@
 
 #include <QWidget>
 #include "database/BusTripRepository.h"
-#include <QFileDialog>
-#include <QFile>
-#include <QMessageBox>
+
 
 class QLineEdit;
 class QComboBox;

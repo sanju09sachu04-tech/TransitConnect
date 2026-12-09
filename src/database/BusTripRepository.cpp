@@ -118,7 +118,7 @@ bool BusTripRepository::updateTrip(const BusTrip &trip)
         "arrival_datetime = :arrivalTime, "
         "operating_days = :days, "
         "description = :description "
-        "WHERE trip_id = :id"
+        "WHERE trip_id = :id" 
     );
 
     query.bindValue(":route", trip.routeId);
